@@ -1,0 +1,66 @@
+.task-card{
+    background:white;
+    border-radius:12px;
+    padding:18px;
+    margin-bottom:18px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}
+
+.task-card h3{
+    margin-bottom:10px;
+}
+
+.task-card p{
+    color:#666;
+    font-size:14px;
+}
+
+.task-info{
+    margin-top:15px;
+}
+
+.priority{
+    display:inline-block;
+    padding:6px 12px;
+    border-radius:20px;
+    margin-top:15px;
+    color:white;
+    font-size:13px;
+    font-weight:bold;
+}
+
+.priority.high{
+    background:#e53935;
+}
+
+.priority.medium{
+    background:#fb8c00;
+}
+
+.priority.low{
+    background:#43a047;
+}
+
+.task-buttons{
+    display:flex;
+    gap:10px;
+    margin-top:20px;
+}
+
+.task-buttons button{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.task-buttons button:first-child{
+    background:#0052cc;
+    color:white;
+}
+
+.task-buttons button:last-child{
+    background:#d32f2f;
+    color:white;
+}

@@ -1,0 +1,21 @@
+.analytics{
+    padding:20px;
+}
+
+.analytics h1{
+    margin-bottom:30px;
+}
+
+.charts{
+    display:flex;
+    gap:200px;
+}
+
+.chart-card{
+    flex:10;
+    width: 300px;
+    background:white;
+    padding:20px;
+    border-radius:15px;
+    box-shadow:0 4px 12px rgba(0,0,0,.08);
+}

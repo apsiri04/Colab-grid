@@ -1,0 +1,30 @@
+.calendar-left .react-calendar{
+    width:100%;
+    border:none;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+    padding:20px;
+}
+
+.calendar-page{
+    display:flex;
+    gap:40px;
+    padding:30px;
+}
+
+.calendar-left{
+    flex:0.45;
+}
+
+.calendar-right{
+    flex:0.55;
+}
+
+.calendar-task{
+    background:white;
+    padding:20px;
+    margin-bottom:15px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+

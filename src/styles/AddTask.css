@@ -1,0 +1,95 @@
+.add-task-container {
+  display: flex;
+    gap: 200px;
+    align-items: flex-start;
+
+    width: 100%;
+
+    background: transparent;
+    box-shadow: none;
+    padding: 0;
+}
+
+.add-task-container h2 {
+  margin-bottom: 20px;
+}
+
+.add-task-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.add-task-form input,
+.add-task-form textarea,
+.add-task-form select {
+  padding: 12px;
+  border: 1px solid #dcdfe4;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.add-task-form textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+.add-task-form button {
+  background: #0052cc;
+  color: white;
+  border: none;
+  padding: 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.add-task-form button:hover {
+  background: #0747a6;
+}
+
+.add-task-page{
+    /* display:flex;
+    gap:30px;
+    align-items:flex-start; */
+     padding:30px;
+}
+
+.add-task-left{
+    flex:0.45;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+}
+
+.add-task-right{
+    flex:0.55;
+    background:white;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 4px 10px rgba(0,0,0,.08);
+    max-height:85vh;
+    overflow-y:auto;
+}
+
+.preview-card{
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:10px;
+    margin-bottom:15px;
+}
+
+.delete-btn{
+    margin-top:10px;
+    background:#dc3545;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.delete-btn:hover{
+    background:#b02a37;
+}

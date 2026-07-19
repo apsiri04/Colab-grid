@@ -1,0 +1,37 @@
+.navbar{
+    background:white;
+    padding:18px 30px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 3px 10px rgba(0,0,0,.08);
+    margin-bottom:25px;
+}
+
+.navbar-right{
+    display:flex;
+    align-items:center;
+    gap:20px;
+}
+
+.search-box{
+    width:250px;
+    padding:10px 15px;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+
+.notification-btn{
+    border:none;
+    background:white;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.profile{
+    background:#0052cc;
+    color:white;
+    padding:10px 15px;
+    border-radius:20px;
+    font-weight:bold;
+}

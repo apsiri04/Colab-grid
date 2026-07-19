@@ -1,0 +1,38 @@
+.sidebar{
+    width:250px;
+    height:100vh;
+    background:#172b4d;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    padding:20px;
+}
+
+.sidebar h2{
+    margin-bottom:35px;
+}
+
+.sidebar button{
+    display:flex;
+    align-items:center;
+    gap:12px;
+
+    background:none;
+    color:white;
+
+    border:none;
+
+    padding:14px;
+
+    font-size:20px;
+
+    cursor:pointer;
+
+    border-radius:8px;
+
+    margin-bottom:10px;
+}
+
+.sidebar button:hover{
+    background:#0052cc;
+}
