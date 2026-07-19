@@ -1,16 +1,63 @@
-# React + Vite
+# Colab Grid
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Colab Grid is a modern task management dashboard built with React and Vite. It helps users organize work across a dashboard, kanban board, analytics view, and calendar view in one place.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Dashboard with summary cards for total, completed, pending, and overdue tasks
+- Add new tasks with title, description, assignee, due date, and priority
+- Kanban board with drag-and-drop task movement between Todo, In Progress, and Done
+- Analytics charts for task status and priority distribution
+- Calendar view to inspect tasks by selected date
+- Local storage persistence so tasks remain available after refresh
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite
+- React Calendar
+- React Beautiful DnD / Hello Pangea Drag and Drop
+- Recharts
+- CSS for styling
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js 18 or higher
+- npm or yarn
+
+### Installation
+
+1. Clone the repository
+2. Install dependencies:
+
+```bash
+npm install
+```
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+The app will be available at the local Vite URL shown in the terminal.
+
+### Build for production
+
+```bash
+npm run build
+```
+
+## Project Structure
+
+- src/components - UI components for dashboard, kanban board, analytics, calendar, and task forms
+- src/context - task state management using React context
+- src/styles - component-specific CSS files
+- src/data - task handling helpers and sample data
+
+## Notes
+
+This project currently uses browser local storage for data persistence and does not include a backend or database.
+
