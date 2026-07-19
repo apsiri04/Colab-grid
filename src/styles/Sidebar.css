@@ -1,11 +1,14 @@
 .sidebar{
-    width:250px;
+    width:220px;
     height:100vh;
     background:#172b4d;
     color:white;
     display:flex;
     flex-direction:column;
-    padding:20px;
+    padding:18px;
+    position:sticky;
+    top:0;
+    flex-shrink:0;
 }
 
 .sidebar h2{

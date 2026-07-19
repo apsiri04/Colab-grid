@@ -16,11 +16,10 @@ function App() {
 
 
   return (
-  <div style={{ display: "flex" }}>
+  <div style={{ display: "flex", minHeight: "100vh", width: "100%" }}>
        <Sidebar setPage={setPage} />
 
-
-    <div style={{ padding: "20px" }}>
+    <div style={{ flex: 1, padding: "16px 18px 20px", minWidth: 0 }}>
       {page === "dashboard" && <DashboardHandle />}
       {page === "addTask" && <AddTask />}
       {page === "kanban" && <KanbanBoard />}
